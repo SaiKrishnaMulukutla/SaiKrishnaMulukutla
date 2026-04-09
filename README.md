@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Sai%20Krishna%20Mulukutla&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%7C%20AI%20%26%20ML%20Enthusiast&descAlignY=58&descColor=a78bfa"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=46&duration=4000&pause=2000&color=A78BFA&center=true&vCenter=true&width=750&height=80&lines=Mulukutla+Sai+Krishna" alt="Mulukutla Sai Krishna"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+production-grade+systems+%F0%9F%9A%80;Go+%7C+Python+%7C+TypeScript+%7C+React;Microservices+%7C+Kafka+%7C+Redis+%7C+Docker;AI+%2B+Backend+Engineering+%F0%9F%A4%96)](https://git.io/typing-svg)
 
@@ -21,7 +21,9 @@
 
 ---
 
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="320"/>
+<div align="center">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="380"/>
+</div>
 
 ## About Me
 
@@ -54,8 +56,6 @@ func main() {
     _ = me
 }
 ```
-
-<br clear="right"/>
 
 - 🏗️ Built a **production Uber-style backend** — 6 Go microservices, Kafka, Redis GEO, Docker
 - 🖥️ Built a **full-stack ride-hailing frontend** — React monorepo, WebSocket live tracking, Razorpay
